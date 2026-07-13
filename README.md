@@ -1,9 +1,9 @@
-<<<<<<< HEAD
-# ☕ Cafelio — Cafe Management System
+
+ Cafelio — Cafe Management System
 
 A complete, fully-functional cafe management system built with **HTML, CSS, JavaScript (AJAX)** on the frontend and **PHP & MySQL** on the backend. 
 
-## 🚀 Getting Started
+Getting Started
 
 1. Import the `database.sql` file into your MySQL database (e.g., using phpMyAdmin) to create the `cafe_db` database and populate it with sample data.
 2. Ensure the project folder is hosted on a local web server with PHP support (like XAMPP, WAMP, or MAMP) inside the `htdocs` or `www` directory.
@@ -124,7 +124,5 @@ Data is persistently stored in a **MySQL database** and accessed securely via **
 - **Database**: MySQL (PDO)
 - **Libraries**: Bootstrap 5.3 (Modal/Utilities), Bootstrap Icons, jQuery 3.7
 - **Typography**: Google Fonts
-=======
-# Cafelio-Cafe-Management-System-
-A web-based Cafe Management System built using PHP, MySQL, HTML, CSS, JavaScript, and Bootstrap for managing orders, menu items, customers, and billing.
->>>>>>> 0a5773a1e27c8d5b1182a3d0af2257bbea377fac
+
+
