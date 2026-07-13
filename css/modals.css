@@ -1,0 +1,131 @@
+/* ======= MODALS ======= */
+
+.custom-modal {
+  background: var(--cream);
+  border: 1.5px solid var(--cream-2);
+  border-radius: var(--radius-lg) !important;
+  box-shadow: var(--shadow-lg);
+}
+
+.modal-header {
+  background: var(--cream);
+  border-bottom: 1.5px solid var(--cream-2);
+  padding: 16px 20px;
+}
+
+.modal-title {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.btn-close-custom {
+  background: none;
+  border: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: var(--caramel-dark);
+  line-height: 1;
+  padding: 0 4px;
+  transition: var(--transition);
+}
+
+.btn-close-custom:hover {
+  color: var(--coffee);
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+.modal-body label {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--caramel-dark);
+  display: block;
+  margin-bottom: 6px;
+}
+
+.modal-body .form-control,
+.modal-body .form-select {
+  background: #fff;
+  border: 1.5px solid var(--caramel-light);
+  border-radius: 8px;
+  color: var(--warm-brown);
+  font-family: var(--font-body);
+  font-size: 14px;
+  padding: 8px 12px;
+}
+
+.modal-body .form-control:focus,
+.modal-body .form-select:focus {
+  border-color: var(--caramel);
+  box-shadow: 0 0 0 3px rgba(200, 162, 107, 0.12);
+  outline: none;
+}
+
+.modal-footer {
+  padding: 14px 20px;
+  border-top: 1.5px solid var(--cream-2);
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  background: var(--cream);
+}
+
+
+/* ======= ORDER DETAIL ======= */
+
+.order-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.order-items-list {
+  margin-bottom: 16px;
+}
+
+.order-item-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--cream-2);
+  font-size: 14px;
+}
+
+.order-total-section {
+  background: var(--cream);
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 12px;
+}
+
+.status-select-group {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.status-btn {
+  padding: 7px 14px;
+  border: 1.5px solid var(--caramel-light);
+  border-radius: 20px;
+  background: none;
+  font-size: 12px;
+  font-family: var(--font-body);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.status-btn.active {
+  background: var(--caramel);
+  border-color: var(--caramel);
+  color: var(--espresso);
+  font-weight: 500;
+}

@@ -1,0 +1,165 @@
+/* ======= MENU GRID ======= */
+
+.menu-filters {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+}
+
+.menu-card {
+  background: #fff;
+  border: 1.5px solid var(--cream-2);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  transition: var(--transition);
+  position: relative;
+}
+
+.menu-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.menu-card-header {
+  background: var(--cream);
+  padding: 20px;
+  text-align: center;
+  font-size: 40px;
+  border-bottom: 1.5px solid var(--cream-2);
+}
+
+.menu-card-body {
+  padding: 14px 16px;
+}
+
+.menu-card-name {
+  font-family: var(--font-display);
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+.menu-card-cat {
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--caramel-dark);
+  margin-top: 2px;
+}
+
+.menu-card-desc {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 6px;
+  line-height: 1.4;
+}
+
+.menu-card-price {
+  font-family: var(--font-mono);
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--coffee);
+  margin-top: 8px;
+}
+
+.menu-card-footer {
+  padding: 10px 16px;
+  border-top: 1px solid var(--cream-2);
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.availability-toggle {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+  color: var(--caramel-dark);
+}
+
+.toggle-switch {
+  width: 32px;
+  height: 18px;
+  background: #ddd;
+  border-radius: 9px;
+  position: relative;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.toggle-switch.on {
+  background: var(--sage);
+}
+
+.toggle-switch::after {
+  content: "";
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  background: #fff;
+  border-radius: 50%;
+  top: 2px;
+  left: 2px;
+  transition: var(--transition);
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
+}
+
+.toggle-switch.on::after {
+  left: 16px;
+}
+
+.btn-edit,
+.btn-delete {
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition);
+}
+
+.btn-edit {
+  background: var(--cream-2);
+  color: var(--coffee);
+}
+
+.btn-edit:hover {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.btn-delete {
+  background: var(--cream-2);
+  color: #d32f2f;
+}
+
+.btn-delete:hover {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+.unavail-badge {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  font-size: 10px;
+  padding: 2px 8px;
+  border-radius: 20px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

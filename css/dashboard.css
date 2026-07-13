@@ -1,0 +1,239 @@
+/* STATS GRID  */
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.stat-card {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  border: 1.5px solid var(--cream-2);
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.stat-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--accent);
+}
+
+.stat-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow);
+}
+
+.stat-icon {
+  width: 44px;
+  height: 44px;
+  background: color-mix(in srgb, var(--accent) 12%, transparent);
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.stat-value {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--coffee);
+  line-height: 1;
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: var(--caramel-dark);
+  margin-top: 4px;
+}
+
+.stat-sub {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 4px;
+}
+
+
+/* CARD PANEL  */
+
+.card-panel {
+  background: #fff;
+  border-radius: var(--radius-lg);
+  border: 1.5px solid var(--cream-2);
+  overflow: hidden;
+}
+
+.panel-header {
+  padding: 16px 20px;
+  border-bottom: 1.5px solid var(--cream-2);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.panel-header h3 {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--coffee);
+}
+
+
+/* RECENT ORDERS  */
+
+.recent-list {
+  padding: 8px 0;
+}
+
+.recent-order-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 20px;
+  border-bottom: 1px solid var(--cream-2);
+  transition: var(--transition);
+  cursor: pointer;
+}
+
+.recent-order-item:last-child {
+  border-bottom: none;
+}
+
+.recent-order-item:hover {
+  background: var(--cream);
+}
+
+.order-num {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--caramel-dark);
+  width: 50px;
+}
+
+.order-info {
+  flex: 1;
+  min-width: 0;
+}
+
+.order-customer {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--warm-brown);
+}
+
+.order-items-preview {
+  font-size: 12px;
+  color: #aaa;
+  margin-top: 2px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.order-amount {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--coffee);
+}
+
+
+/* ======= TOP ITEMS ======= */
+
+.top-items-list {
+  padding: 12px 20px;
+}
+
+.top-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px 0;
+  border-bottom: 1px solid var(--cream-2);
+}
+
+.top-item:last-child {
+  border-bottom: none;
+}
+
+.top-item-rank {
+  width: 22px;
+  height: 22px;
+  background: var(--caramel);
+  color: var(--espresso);
+  border-radius: 50%;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.top-item-name {
+  flex: 1;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.top-item-count {
+  font-size: 12px;
+  color: var(--caramel-dark);
+  font-family: var(--font-mono);
+}
+
+
+/* ======= QUICK ACTIONS ======= */
+
+.quick-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  padding: 16px 20px;
+}
+
+.qa-btn {
+  background: var(--cream);
+  border: 1.5px solid var(--caramel-light);
+  border-radius: 10px;
+  padding: 14px 12px;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--coffee);
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  transition: var(--transition);
+}
+
+.qa-btn i {
+  font-size: 20px;
+  color: var(--caramel-dark);
+}
+
+.qa-btn:hover {
+  background: var(--caramel-light);
+  border-color: var(--caramel);
+  transform: translateY(-1px);
+}

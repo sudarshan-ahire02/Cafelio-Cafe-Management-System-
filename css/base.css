@@ -1,0 +1,37 @@
+:root {
+  --cream: #f4ece2;        /* Warm background */
+  --cream-2: #ebdcc8;      /* Slightly darker cream/borders */
+  --warm-brown: #331f13;
+  --coffee: #4e2e1a;
+  --espresso: #28160c;     /* Darker rich brown for sidebar bg base */
+  --caramel: #b18458;      /* Caramel main active */
+  --caramel-light: #d6b896; 
+  --caramel-dark: #8c603a;
+  --gold: #d4a843;
+  --sage: #5a9e7a;
+  --rust: #e07b54;
+  --plum: #7c6ea6;
+  --sidebar-w: 240px;
+  --topbar-h: 60px;
+  --radius: 12px;
+  --radius-lg: 18px;
+  --shadow: 0 4px 24px rgba(44, 26, 14, 0.1);
+  --shadow-lg: 0 12px 48px rgba(44, 26, 14, 0.15);
+  --transition: 0.2s ease;
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", sans-serif;
+  --font-mono: "DM Mono", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--warm-brown);
+  overflow-x: hidden;
+}

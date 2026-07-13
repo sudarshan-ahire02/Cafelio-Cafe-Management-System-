@@ -1,0 +1,263 @@
+/* ======= BUTTONS ======= */
+
+.btn-primary-custom {
+  background: var(--caramel);
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px 24px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: var(--transition);
+  box-shadow: 0 4px 12px rgba(177, 132, 88, 0.2);
+}
+
+.btn-primary-custom:hover {
+  background: var(--caramel-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(177, 132, 88, 0.3);
+}
+
+.btn-secondary-custom {
+  background: #ffffff;
+  color: var(--coffee);
+  border: 1px solid var(--caramel-light);
+  border-radius: 12px;
+  padding: 12px 20px;
+  font-family: var(--font-body);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  transition: var(--transition);
+}
+
+.btn-secondary-custom:hover {
+  background: var(--cream-2);
+}
+
+.btn-text {
+  background: none;
+  border: none;
+  color: var(--caramel-dark);
+  font-size: 13px;
+  font-weight: 500;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 6px;
+  transition: var(--transition);
+}
+
+.btn-text:hover {
+  color: var(--coffee);
+  background: var(--cream-2);
+}
+
+
+/* ======= STATUS BADGES ======= */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.status-pending {
+  background: #fff3e0;
+  color: #e65100;
+}
+
+.status-preparing {
+  background: #e3f2fd;
+  color: #1565c0;
+}
+
+.status-ready {
+  background: #e8f5e9;
+  color: #2e7d32;
+}
+
+.status-completed {
+  background: #f3e5f5;
+  color: #6a1b9a;
+}
+
+.status-cancelled {
+  background: #fce4ec;
+  color: #c62828;
+}
+
+
+/* ======= FILTER TABS ======= */
+
+.filter-tabs {
+  display: flex;
+  gap: 4px;
+  background: var(--cream-2);
+  padding: 4px;
+  border-radius: 10px;
+}
+
+.filter-tab {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 7px;
+  background: none;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--caramel-dark);
+  cursor: pointer;
+  transition: var(--transition);
+  white-space: nowrap;
+}
+
+.filter-tab.active {
+  background: #fff;
+  color: var(--coffee);
+  font-weight: 500;
+  box-shadow: 0 1px 4px rgba(44, 26, 14, 0.1);
+}
+
+
+/* ======= SEARCH INPUT ======= */
+
+.search-input {
+  background: #fff;
+  border: 1.5px solid var(--caramel-light);
+  border-radius: 8px;
+  padding: 8px 14px;
+  font-family: var(--font-body);
+  font-size: 14px;
+  color: var(--warm-brown);
+  transition: var(--transition);
+  min-width: 220px;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: var(--caramel);
+  box-shadow: 0 0 0 3px rgba(200, 162, 107, 0.12);
+}
+
+
+/* ======= TOAST ======= */
+
+.toast-container {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  z-index: 99999;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toast-item {
+  background: var(--espresso);
+  color: var(--cream);
+  padding: 12px 18px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 240px;
+  max-width: 340px;
+  box-shadow: var(--shadow-lg);
+  animation: slideInUp 0.3s ease forwards;
+  border-left: 3px solid var(--caramel);
+}
+
+.toast-item.success {
+  border-left-color: var(--sage);
+}
+
+.toast-item.error {
+  border-left-color: var(--rust);
+}
+
+@keyframes slideInUp {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* ======= EMPTY STATE ======= */
+
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: #bbb;
+}
+
+.empty-state i {
+  font-size: 48px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.empty-state p {
+  font-size: 15px;
+}
+
+
+/* ======= LOADING ======= */
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--cream-2) 25%,
+    var(--cream) 50%,
+    var(--cream-2) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: 6px;
+  display: block;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+
+/* ======= FORM CONTROL OVERRIDE ======= */
+
+.form-control,
+.form-select {
+  font-family: var(--font-body);
+}
+
+.form-check-input:checked {
+  background-color: var(--caramel);
+  border-color: var(--caramel);
+}
